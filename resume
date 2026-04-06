@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Resume</title>
+
+<style>
+
+body{
+    font-family: Arial, Helvetica, sans-serif;
+    margin:0;
+    padding:0;
+    background:#f4f4f4;
+}
+
+.container{
+    width:900px;
+    margin:auto;
+    background:white;
+    padding:30px;
+}
+
+h1{
+    font-size:38px;
+    margin-bottom:5px;
+}
+
+.header-line{
+    font-size:14px;
+    color:#444;
+}
+
+.contact{
+    margin-top:10px;
+    font-size:14px;
+}
+
+.section-title{
+    background:#d9d9d9;
+    padding:8px;
+    margin-top:25px;
+    font-weight:bold;
+    border-radius:20px;
+}
+
+p{
+    font-size:14px;
+    line-height:1.6;
+}
+
+.education-item,
+.exp-item{
+    display:flex;
+    justify-content:space-between;
+    margin-top:10px;
+}
+
+ul{
+    margin-top:5px;
+}
+
+li{
+    margin-bottom:6px;
+}
+
+.skills b{
+    font-weight:bold;
+}
+
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+<h1>PALWINDER KAUR</h1>
+
+<div class="header-line">
+BIOTECHNOLOGY UNDERGRADUATE | ASPIRING BIOINFORMATICS | QA & QC TRAINEE
+</div>
+
+<div class="contact">
+📍 Ambala, Haryana |
+📧 Palwinderk1609@gmail.com |
+📞 8278949981 |
+🔗 linkedin.com/in/palwinder-kaur-7b3299376
+</div>
+
+<div class="section-title">SUMMARY</div>
+<p>
+B.Tech Biotechnology student at Maharishi Markandeshwar (Deemed to be University)
+with hands-on exposure gained during summer training at the Central Research
+Institute, Kasauli in Quality Control and Quality Assurance. Skilled in QC & QA,
+ELISA, MS Excel, Basic Python, familiar with Bioinformatics tools, Animal Handling,
+Microbiological techniques. Passionate about biotechnology innovation with growing
+focus on Quality Control, Bioinformatics and Data Analysis.
+</p>
+
+<div class="section-title">EDUCATION</div>
+
+<div class="education-item">
+<div>
+<b>Maharishi Markandeshwar University</b><br>
+B.Tech Biotechnology<br>
+Current CGPA: 9.64
+</div>
+<div>
+Aug 2023 – May 2027<br>
+Ambala, Haryana
+</div>
+</div>
+
+<div class="education-item">
+<div>
+<b>Mata Gujri Sec. School</b><br>
+CBSE – 88.2%
+</div>
+<div>
+2021 – 2022<br>
+Patiala, Punjab
+</div>
+</div>
+
+<div class="education-item">
+<div>
+<b>Mata Gujri Sec. School</b><br>
+CBSE – 78.2%
+</div>
+<div>
+2019 – 2020<br>
+Patiala, Punjab
+</div>
+</div>
+
+<div class="section-title">EXPERIENCE</div>
+
+<div class="exp-item">
+<div>
+<b>Quality Control & Quality Assurance (Intern)</b><br>
+Central Research Institute (CRI) – Kasauli, India
+</div>
+<div>05/2025 – 06/2025</div>
+</div>
+
+<ul>
+<li>Assisted in QA & QC operations under SOP guidelines.</li>
+<li>Performed water testing, environmental monitoring, MPN test & LAL test.</li>
+<li>Conducted ELISA and Gel Electrophoresis.</li>
+<li>Animal house: handling, breeding and potency testing on mice.</li>
+<li>Ensured regulatory compliance and laboratory documentation.</li>
+<li>Followed GMP and GDP practices.</li>
+</ul>
+
+<div class="section-title">SKILLS</div>
+
+<div class="skills">
+<ul>
+<li><b>Quality Control & QA:</b> SOP documentation, Environmental Monitoring, Water testing, MPN test, LAL test</li>
+<li><b>Animal Handling:</b> Housing, breeding, potency testing on mice</li>
+<li><b>Microbiological Techniques:</b> Culture, media preparation, serial dilution, streak plate</li>
+<li><b>Molecular Techniques:</b> ELISA, Gel Electrophoresis, DNA isolation, Spectrophotometry</li>
+<li><b>Technical Skills:</b> MS Excel, Python (basic), SQL (basic), Bioinformatics tools</li>
+</ul>
+</div>
+
+<div class="section-title">CERTIFICATIONS</div>
+
+<ul>
+<li>Coursera – Bioinformatics Specialization (University of California San Diego)</li>
+<li>Infosys – Genetics: A Complete Guide to Genetics</li>
+<li>Infosys – Microbiology: A Complete Guide to Microbiology</li>
+<li>Infosys – Medical Ethics</li>
+</ul>
+
+<div class="section-title">EXTRA CURRICULAR ACTIVITIES</div>
+
+<ul>
+<li>Participated in Robosoccer (Universum).</li>
+<li>Poster presentation in Indo-Japan Conference.</li>
+<li>MMCreators awareness program on Intellectual Property Rights.</li>
+</ul>
+
+<div class="section-title">LANGUAGES</div>
+
+<ul>
+<li>English</li>
+<li>Hindi</li>
+<li>Punjabi</li>
+</ul>
+
+</div>
+
+</body>
+</html>
